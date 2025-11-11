@@ -1,0 +1,96 @@
+// ejemplos.rest
+### Health Check
+GET http://localhost:3000/health
+
+### Crear Categoría 1
+POST http://localhost:3000/api/categorias
+Content-Type: application/json
+
+{
+  "id": "cat-001",
+  "nombre": "Trajes Formales"
+}
+
+### Crear Categoría 2
+POST http://localhost:3000/api/categorias
+Content-Type: application/json
+
+{
+  "id": "cat-002",
+  "nombre": "Trajes Casuales"
+}
+
+### Crear Categoría 3
+POST http://localhost:3000/api/categorias
+Content-Type: application/json
+
+{
+  "id": "cat-003",
+  "nombre": "Trajes de Gala"
+}
+
+### Listar todas las categorías
+GET http://localhost:3000/api/categorias
+
+### Obtener categoría específica
+GET http://localhost:3000/api/categorias/cat-001
+
+### Editar categoría
+PUT http://localhost:3000/api/categorias/cat-001
+Content-Type: application/json
+
+{
+  "nombre": "Trajes Formales Clásicos"
+}
+
+### Eliminar categoría
+DELETE http://localhost:3000/api/categorias/cat-002
+
+### ===== MODELOS DE TRAJE =====
+
+### Crear Modelo de Traje 1
+POST http://localhost:3000/api/modelos
+Content-Type: application/json
+
+{
+  "id": "mod-001",
+  "nombre": "Traje Azul Marino",
+  "categoriaId": "cat-001"
+}
+
+### Crear Modelo de Traje 2
+POST http://localhost:3000/api/modelos
+Content-Type: application/json
+
+{
+  "id": "mod-002",
+  "nombre": "Traje Gris Clásico",
+  "categoriaId": "cat-001"
+}
+
+### Crear Modelo de Traje 3
+POST http://localhost:3000/api/modelos
+Content-Type: application/json
+
+{
+  "id": "mod-003",
+  "nombre": "Traje Beige Casual",
+  "categoriaId": "cat-002"
+}
+
+### Obtener Modelo específico
+GET http://localhost:3000/api/modelos/mod-001
+
+### Listar Modelos por Categoría
+GET http://localhost:3000/api/modelos/categoria/cat-001
+
+### Editar Modelo de Traje
+PUT http://localhost:3000/api/modelos/mod-001
+Content-Type: application/json
+
+{
+  "nombre": "Traje Azul Marino Ejecutivo"
+}
+
+### Eliminar Modelo de Traje
+DELETE http://localhost:3000/api/modelos/mod-003
